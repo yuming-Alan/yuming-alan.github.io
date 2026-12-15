@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>楊育銘 Yuming Yang | Facility / OT System Integration & Industrial AI</title>
+  <meta name="description" content="楊育銘 (Yuming Yang) — 約 9 年自動化、半導體設備整合、12 廠區高可用廠務 OT 架構與 AI/RPA 數位轉型實績。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <a href="#hero" class="brand-mark">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="brand-name">YUMING YANG</span>
+        <span class="brand-tag" data-i18n="brandTag">OT 架構 × 工業 AI</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#framework" data-i18n="navFramework">能力金字塔</a>
+        <a href="#architecture" data-i18n="navArch">冗餘架構模擬</a>
+        <a href="#projects" data-i18n="navProjects">核心專案</a>
+        <a href="#journey" data-i18n="navJourney">職涯軌跡</a>
+        <a href="#credentials" data-i18n="navCreds">證照與榮譽</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang="zh">繁中</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="navContact">聯絡 / 履歷</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#framework" data-i18n="navFramework">能力金字塔</a>
+      <a href="#architecture" data-i18n="navArch">冗餘架構模擬</a>
+      <a href="#projects" data-i18n="navProjects">核心專案</a>
+      <a href="#journey" data-i18n="navJourney">職涯軌跡</a>
+      <a href="#credentials" data-i18n="navCreds">證照與榮譽</a>
+      <a href="#contact" data-i18n="navContact">聯絡 / 履歷</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section: 5-Second Value Recognition -->
+    <section class="hero" id="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="pill-pulse"></span>
+            <span data-i18n="heroBadge">SINGLE-PLC FAILURE SHUTDOWNS: 0 / YR · 12+ GLOBAL FABS</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-name" data-i18n="heroName">楊育銘 Yuming Yang</span>
+            <span class="hero-headline" data-i18n="heroHeadline">
+              從設備現場走到 12 廠區冗餘 OT 架構，<br />以 AI 與流程自動化創造可量化價值。
+            </span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            具備約 9 年半導體自動化、設備軟硬體整合與高可用廠務 OT 系統規劃經驗。擅長將複雜底層控制架構轉化為「零停機風險」與「跨廠區人效提升」的實際商業成果。
+          </p>
+
+          <!-- Role Lens Switcher for Interviewers -->
+          <div class="lens-bar">
+            <span class="lens-label" data-i18n="lensLabel">面試官快速視角：</span>
+            <div class="lens-buttons" role="tablist" aria-label="Interviewer perspective">
+              <button type="button" class="lens-btn active" data-lens="all" data-i18n="lensAll">全覽價值</button>
+              <button type="button" class="lens-btn" data-lens="ot" data-i18n="lensOt">廠務 OT / 可靠度主管</button>
+              <button type="button" class="lens-btn" data-lens="ai" data-i18n="lensAi">智慧製造 / AI 轉型主管</button>
+              <button type="button" class="lens-btn" data-lens="eq" data-i18n="lensEq">設備 / 自動化整合主管</button>
+            </div>
+          </div>
+
+          <!-- Dynamic Focus Callout updated by Lens -->
+          <div class="lens-callout" id="lensCallout" role="status">
+            <strong data-i18n="calloutAllTitle">全棧工業整合視角：</strong>
+            <span data-i18n="calloutAllBody">橫跨設備開發（ABON / ULVAC）至晶圓廠務核心架構（UMC），同時具備 Siemens S7-410-5H 冗餘架構規劃能力與全公司認證的 AI 種子講師實戰力。</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="ctaProjects">探索 6 大實戰案例 ↓</a>
+            <a href="#architecture" class="btn btn-outline" data-i18n="ctaSim">體驗冗餘架構模擬</a>
+            <a href="Portfolio (AI SUMMARY).pdf" target="_blank" rel="noopener" class="btn btn-ghost" data-i18n="ctaPortfolio">作品集 PDF ↗</a>
+          </div>
+        </div>
+
+        <!-- Hero Right: 4 Hardcore KPI Cards -->
+        <div class="hero-kpis" aria-label="Key Achievements">
+          <article class="kpi-card kpi-highlight" data-track="ot">
+            <div class="kpi-top">
+              <span class="kpi-tag">OT RELIABILITY</span>
+              <span class="kpi-icon">🛡️</span>
+            </div>
+            <div class="kpi-value" data-i18n="kpi1Val">0 件 / 年</div>
+            <div class="kpi-label" data-i18n="kpi1Label">單一 PLC 故障造成停機與產品報廢</div>
+            <div class="kpi-meta" data-i18n="kpi1Meta">40+ 套冗餘系統協作 · 12 個廠區架構規劃</div>
+          </article>
+
+          <article class="kpi-card" data-track="ai">
+            <div class="kpi-top">
+              <span class="kpi-tag">AI &amp; RPA IMPACT</span>
+              <span class="kpi-icon">⚡</span>
+            </div>
+            <div class="kpi-value" data-i18n="kpi2Val">10 人力 / 年</div>
+            <div class="kpi-label" data-i18n="kpi2Label">AI / RPA / n8n 流程自動化年省人力</div>
+            <div class="kpi-meta" data-i18n="kpi2Meta">推廣至海內外 12+ 廠區 · 作業時間 -60~80%</div>
+          </article>
+
+          <article class="kpi-card" data-track="ai">
+            <div class="kpi-top">
+              <span class="kpi-tag">SMART INSPECTION</span>
+              <span class="kpi-icon">📱</span>
+            </div>
+            <div class="kpi-value">67% <span class="kpi-subval">↓</span></div>
+            <div class="kpi-label" data-i18n="kpi3Label">Cupola360 智慧巡檢單次時間縮短</div>
+            <div class="kpi-meta" data-i18n="kpi3Meta">30 min → 10 min · 100% 數位化追蹤</div>
+          </article>
+
+          <article class="kpi-card" data-track="eq">
+            <div class="kpi-top">
+              <span class="kpi-tag">EQUIPMENT &amp; HW</span>
+              <span class="kpi-icon">⚙️</span>
+            </div>
+            <div class="kpi-value" data-i18n="kpi4Val">96 套 / -10%</div>
+            <div class="kpi-label" data-i18n="kpi4Label">LD/ULD 全數驗收 &amp; 濺鍍硬體模組降本</div>
+            <div class="kpi-meta" data-i18n="kpi4Meta">100% Commissioning · ENTRON 電路優化</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 4-Tier Working Experience Framework Pyramid -->
+    <section class="section section-light" id="framework">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">WORKING EXPERIENCE FRAMEWORK</span>
+          <h2 data-i18n="fwTitle">從工具操作到商業價值創造：四層能力架構</h2>
+          <p data-i18n="fwDesc">點擊任一層級查看我在半導體廠務與自動化工程中的實戰角色與技術堆疊。</p>
+        </div>
+
+        <div class="pyramid-layout">
+          <div class="pyramid-stack" role="list">
+            <button type="button" class="tier-card tier-4 active" data-tier="4">
+              <div class="tier-badge">TIER 4 · BUSINESS</div>
+              <div class="tier-main">
+                <strong data-i18n="t4Title">價值創造（參與並創造實際價值）</strong>
+                <span data-i18n="t4Items">可靠度改善 · 成本優化 · 效率提升 · 系統智能化 / AI 應用</span>
+              </div>
+              <span class="tier-arrow">→</span>
+            </button>
+
+            <button type="button" class="tier-card tier-3" data-tier="3">
+              <div class="tier-badge">TIER 3 · SYSTEM</div>
+              <div class="tier-main">
+                <strong data-i18n="t3Title">廠務系統（與系統負責人共同協作）</strong>
+                <span data-i18n="t3Items">電力 Electrical · 空調 HVAC · 純水 Water · 氣體 Gas · CDA</span>
+              </div>
+              <span class="tier-arrow">→</span>
+            </button>
+
+            <button type="button" class="tier-card tier-2" data-tier="2">
+              <div class="tier-badge">TIER 2 · FUNCTION</div>
+              <div class="tier-main">
+                <strong data-i18n="t2Title">技術功能（運用工具解決實際問題）</strong>
+                <span data-i18n="t2Items">控制 Control · 通訊 Communication · 監視 Monitoring · 資料分析 Data Analysis</span>
+              </div>
+              <span class="tier-arrow">→</span>
+            </button>
+
+            <button type="button" class="tier-card tier-1" data-tier="1">
+              <div class="tier-badge">TIER 1 · TOOL</div>
+              <div class="tier-main">
+                <strong data-i18n="t1Title">工程與數位工具（熟悉並實際使用）</strong>
+                <span data-i18n="t1Items">Siemens / Rockwell / Mitsubishi PLC · ProfetAI · GE Csense · RPA · n8n</span>
+              </div>
+              <span class="tier-arrow">→</span>
+            </button>
+          </div>
+
+          <aside class="tier-detail-panel" id="tierDetailPanel" aria-live="polite">
+            <!-- Populated by app.js -->
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive OT High-Availability Architecture Simulator -->
+    <section class="section section-dark" id="architecture">
+      <div class="container">
+        <div class="section-header section-header-dark">
+          <span class="eyebrow eyebrow-cyan">INTERACTIVE OT ARCHITECTURE DEMO</span>
+          <h2 data-i18n="archTitle">高可用廠務 PLC 雙環冗餘架構：互動式容錯模擬</h2>
+          <p data-i18n="archDesc">
+            在 12 廠區規劃與 40+ 套新建廠系統協作中導入的 Siemens S7-410-5H × ET200SP HA R1 架構。點擊下方故障情境按鈕，立即觀察系統如何維持「0 停機」。
+          </p>
+        </div>
+
+        <div class="sim-wrapper">
+          <div class="sim-controls" role="group" aria-label="Failure scenario simulator">
+            <button type="button" class="sim-btn active" data-mode="normal" data-i18n="simNormal">
+              ✅ 正常雙冗餘運行 (Normal R1)
+            </button>
+            <button type="button" class="sim-btn" data-mode="cpu_fault" data-i18n="simCpuFault">
+              ⚠️ 模擬 CPU A 單點故障
+            </button>
+            <button type="button" class="sim-btn" data-mode="ring_fault" data-i18n="simRingFault">
+              🔌 模擬 PROFINET Ring A 斷線
+            </button>
+            <button type="button" class="sim-btn" data-mode="migration" data-i18n="simMigration">
+              🔄 ET200M → ET200SP HA 現代化對比
+            </button>
+          </div>
+
+          <div class="sim-canvas-grid">
+            <!-- Interactive Architecture SVG -->
+            <div class="sim-diagram-box" id="simDiagramBox">
+              <svg id="otSvg" viewBox="0 0 760 390" class="ot-svg" role="img" aria-label="Siemens S7-410-5H Redundant Architecture Diagram">
+                <defs>
+                  <filter id="glowCyan" x="-20%" y="-20%" width="140%" height="140%">
+                    <feGaussianBlur stdDeviation="3" result="blur" />
+                    <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                  </filter>
+                </defs>
+
+                <!-- Background Grid -->
+                <rect x="0" y="0" width="760" height="390" rx="14" fill="#0B1626" stroke="#1E3A5F" stroke-width="1.5" />
+
+                <!-- Sync Link -->
+                <line id="svgSyncLink" x1="255" y1="62" x2="505" y2="62" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 4" />
+                <rect x="322" y="45" width="116" height="22" rx="11" fill="#0F2744" stroke="#38BDF8" stroke-width="1" />
+                <text x="380" y="60" text-anchor="middle" fill="#BAE6FD" font-size="10.5" font-family="JetBrains Mono, monospace">System Redundancy</text>
+
+                <!-- CPU A -->
+                <g id="nodeCpuA" class="svg-node">
+                  <rect x="115" y="28" width="140" height="68" rx="10" fill="#102A43" stroke="#10B981" stroke-width="2.5" />
+                  <text x="185" y="52" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700">S7-410-5H (CPU A)</text>
+                  <text id="cpuAStatusText" x="185" y="72" text-anchor="middle" fill="#34D399" font-size="11" font-family="JetBrains Mono, monospace">MASTER · ACTIVE</text>
+                </g>
+
+                <!-- CPU B -->
+                <g id="nodeCpuB" class="svg-node">
+                  <rect x="505" y="28" width="140" height="68" rx="10" fill="#102A43" stroke="#38BDF8" stroke-width="2.5" />
+                  <text x="575" y="52" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700">S7-410-5H (CPU B)</text>
+                  <text id="cpuBStatusText" x="575" y="72" text-anchor="middle" fill="#38BDF8" font-size="11" font-family="JetBrains Mono, monospace">STANDBY · HOT SYNC</text>
+                </g>
+
+                <!-- PROFINET Ring A (Left Loop) -->
+                <path id="pathRingA" d="M 185 96 L 185 130 C 120 130, 110 195, 225 195 L 250 195" fill="none" stroke="#10B981" stroke-width="3" />
+                <path id="pathRingA2" d="M 545 96 L 545 122 L 220 122 C 145 122, 130 185, 250 185" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="4 3" />
+                <rect x="148" y="138" width="124" height="24" rx="12" fill="#064E3B" stroke="#10B981" stroke-width="1" />
+                <text id="ringALabel" x="210" y="154" text-anchor="middle" fill="#A7F3D0" font-size="11" font-weight="600">PROFINET Ring A</text>
+
+                <!-- PROFINET Ring B (Right Loop) -->
+                <path id="pathRingB" d="M 575 96 L 575 130 C 640 130, 650 195, 535 195 L 510 195" fill="none" stroke="#38BDF8" stroke-width="3" />
+                <path id="pathRingB2" d="M 215 96 L 215 114 L 540 114 C 615 114, 630 185, 510 185" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 3" />
+                <rect x="488" y="138" width="124" height="24" rx="12" fill="#0C4A6E" stroke="#38BDF8" stroke-width="1" />
+                <text id="ringBLabel" x="550" y="154" text-anchor="middle" fill="#BAE6FD" font-size="11" font-weight="600">PROFINET Ring B</text>
+
+                <!-- Redundant Switches -->
+                <rect x="250" y="176" width="110" height="36" rx="8" fill="#172B4D" stroke="#64748B" stroke-width="1.5" />
+                <text x="305" y="198" text-anchor="middle" fill="#E2E8F0" font-size="11">Redundant Switch A</text>
+
+                <rect x="400" y="176" width="110" height="36" rx="8" fill="#172B4D" stroke="#64748B" stroke-width="1.5" />
+                <text x="455" y="198" text-anchor="middle" fill="#E2E8F0" font-size="11">Redundant Switch B</text>
+
+                <line x1="360" y1="194" x2="400" y2="194" stroke="#94A3B8" stroke-width="2" stroke-dasharray="3 3" />
+
+                <!-- ET200SP HA R1 Dual IM -->
+                <line id="dropA" x1="305" y1="212" x2="305" y2="248" stroke="#10B981" stroke-width="2.5" />
+                <line id="dropB" x1="455" y1="212" x2="455" y2="248" stroke="#38BDF8" stroke-width="2.5" />
+
+                <rect x="135" y="248" width="490" height="58" rx="10" fill="#102A43" stroke="#10B981" stroke-width="2" id="ioRack" />
+                <text x="380" y="272" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700">ET200SP HA R1 (Dual Interface Modules + Redundant Power)</text>
+                <text id="ioStatusText" x="380" y="292" text-anchor="middle" fill="#34D399" font-size="11" font-family="JetBrains Mono, monospace">R1 ACTIVE · FIELD CONTROL CONTINUOUS (0 ms PROCESS LOSS)</text>
+
+                <!-- Field Systems -->
+                <line x1="200" y1="306" x2="200" y2="332" stroke="#64748B" stroke-width="2" />
+                <line x1="320" y1="306" x2="320" y2="332" stroke="#64748B" stroke-width="2" />
+                <line x1="440" y1="306" x2="440" y2="332" stroke="#64748B" stroke-width="2" />
+                <line x1="560" y1="306" x2="560" y2="332" stroke="#64748B" stroke-width="2" />
+
+                <rect x="145" y="332" width="110" height="36" rx="7" fill="#1E293B" stroke="#334155" />
+                <text x="200" y="354" text-anchor="middle" fill="#CBD5E1" font-size="11">電力 Electrical</text>
+
+                <rect x="265" y="332" width="110" height="36" rx="7" fill="#1E293B" stroke="#334155" />
+                <text x="320" y="354" text-anchor="middle" fill="#CBD5E1" font-size="11">空調 HVAC</text>
+
+                <rect x="385" y="332" width="110" height="36" rx="7" fill="#1E293B" stroke="#334155" />
+                <text x="440" y="354" text-anchor="middle" fill="#CBD5E1" font-size="11">純水 Water</text>
+
+                <rect x="505" y="332" width="110" height="36" rx="7" fill="#1E293B" stroke="#334155" />
+                <text x="560" y="354" text-anchor="middle" fill="#CBD5E1" font-size="11">氣體 Gas / CDA</text>
+              </svg>
+
+              <!-- Migration Comparison Overlay (shown when mode === migration) -->
+              <div id="migrationView" class="migration-view" hidden>
+                <div class="mig-col mig-asis">
+                  <div class="mig-badge" data-i18n="migAsIs">AS-IS · 既有架構風險</div>
+                  <h4>S7-400 + PROFIBUS DP + ET200M</h4>
+                  <ul>
+                    <li data-i18n="migOld1">ET200M / PROFIBUS 面臨產品生命週期與備品斷料風險</li>
+                    <li data-i18n="migOld2">單鏈路或舊型網路容錯彈性有限，維護停機影響面較大</li>
+                    <li data-i18n="migOld3">後續擴充頻寬與智慧化感測整合受限</li>
+                  </ul>
+                </div>
+                <div class="mig-arrow" aria-hidden="true">➔</div>
+                <div class="mig-col mig-tobe">
+                  <div class="mig-badge mig-badge-tobe" data-i18n="migToBe">TO-BE · 現代化高可用架構</div>
+                  <h4>S7-410-5H + Dual PROFINET + ET200SP HA R1</h4>
+                  <ul>
+                    <li data-i18n="migNew1">雙 CPU 熱備援 + 兩組獨立 PROFINET Ring 與雙電源架構</li>
+                    <li data-i18n="migNew2">大幅降低設備停產、備品汰換與生命週期維護風險</li>
+                    <li data-i18n="migNew3">建立可持續擴充平台，無縫接軌數位轉型與數據採集</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Simulator Readout Panel -->
+            <aside class="sim-telemetry" id="simTelemetry" aria-live="polite">
+              <!-- Populated by app.js -->
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 6 Selected Engineering & Digital Transformation Projects -->
+    <section class="section section-light" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">SELECTED CASE STUDIES</span>
+          <h2 data-i18n="projTitle">六大實戰專案：從現場除錯到跨廠區架構與 AI 轉型</h2>
+          <p data-i18n="projDesc">依照目標職務篩選案例，點擊卡片檢視完整「問題 → 我的角色 → 技術架構 → 量化成果」。</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Project Track Filter">
+          <button type="button" class="filter-tab active" data-filter="all" data-i18n="filterAll">全部專案 (6)</button>
+          <button type="button" class="filter-tab" data-filter="ot" data-i18n="filterOt">OT 冗餘與遷移架構 (2)</button>
+          <button type="button" class="filter-tab" data-filter="ai" data-i18n="filterAi">AI / RPA 與智慧巡檢 (2)</button>
+          <button type="button" class="filter-tab" data-filter="eq" data-i18n="filterEq">設備整合與硬體優化 (2)</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Career Journey Timeline -->
+    <section class="section section-tinted" id="journey">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">CAREER PROGRESSION</span>
+          <h2 data-i18n="journeyTitle">9+ 年職涯演進：從單機設備現場走向 12 廠區系統與 AI 整合</h2>
+        </div>
+
+        <div class="timeline" id="timelineContainer">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Credentials, Certifications, Education & Technical Stack -->
+    <section class="section section-light" id="credentials">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">CREDENTIALS &amp; CORE STACK</span>
+          <h2 data-i18n="credTitle">專業認證、講師榮譽與技術圖譜</h2>
+        </div>
+
+        <div class="cred-grid">
+          <div class="cred-card">
+            <h3 data-i18n="credAwardsTitle">🏆 榮譽與專業證照</h3>
+            <ul class="cred-list" id="certsList">
+              <!-- Populated by app.js -->
+            </ul>
+          </div>
+
+          <div class="cred-card">
+            <h3 data-i18n="credStackTitle">🛠️ 跨領域技術堆疊</h3>
+            <div class="stack-groups" id="stackGroups">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Contact & Brand Assets Download -->
+    <section class="section section-dark contact-section" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-main">
+          <span class="eyebrow eyebrow-cyan">READY FOR IMPACT</span>
+          <h2 data-i18n="contactTitle">想在下一階段團隊建立更穩定、更智慧的 OT 與自動化系統嗎？</h2>
+          <p data-i18n="contactDesc">歡迎透過 Email、LinkedIn 聯繫面試，或直接下載中英文履歷與完整視覺作品集。</p>
+
+          <div class="contact-links">
+            <a href="mailto:arieru930526@gmail.com" class="contact-chip">
+              <span>✉️</span> arieru930526@gmail.com
+            </a>
+            <a href="tel:+886968196535" class="contact-chip">
+              <span>📞</span> 0968-196-535
+            </a>
+            <a href="https://www.linkedin.com/in/yuming0526" target="_blank" rel="noopener" class="contact-chip">
+              <span>in</span> linkedin.com/in/yuming0526 ↗
+            </a>
+            <a href="https://github.com/yuming-alan" target="_blank" rel="noopener" class="contact-chip">
+              <span>💻</span> github.com/yuming-alan ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="download-box">
+          <h3 data-i18n="dlTitle">📄 履歷與作品集檔案下載</h3>
+          <div class="download-list">
+            <a href="Resume_yuming_yang (Chinese).pdf" target="_blank" rel="noopener" class="dl-item">
+              <div>
+                <strong data-i18n="dlZh">中文完整履歷 (PDF)</strong>
+                <span>Resume_yuming_yang (Chinese).pdf</span>
+              </div>
+              <span class="dl-arrow">↗</span>
+            </a>
+            <a href="Resume_yuming_yang (EN).pdf" target="_blank" rel="noopener" class="dl-item">
+              <div>
+                <strong data-i18n="dlEn">英文履歷 (PDF)</strong>
+                <span>Resume_yuming_yang (EN).pdf</span>
+              </div>
+              <span class="dl-arrow">↗</span>
+            </a>
+            <a href="Portfolio (AI SUMMARY).pdf" target="_blank" rel="noopener" class="dl-item">
+              <div>
+                <strong data-i18n="dlPort">技術專案作品集簡報 (8 頁 PDF)</strong>
+                <span>Portfolio (AI SUMMARY).pdf</span>
+              </div>
+              <span class="dl-arrow">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 楊育銘 Yuming Yang · Facility / OT System Integration &amp; Industrial AI</span>
+      <span class="footer-note" data-i18n="footerNote">Built for zero-friction executive &amp; technical review.</span>
+    </div>
+  </footer>
+
+  <!-- Project Deep-Dive Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
